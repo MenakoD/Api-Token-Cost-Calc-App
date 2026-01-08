@@ -1,0 +1,286 @@
+prompt to generate a full web app for API & Token Cost Calculation with all the features you requested.
+
+🚀 Ultimate Prompt: API & Token Cost Calculator Web App
+PROMPT START
+I want you to build a complete, production-ready web application called API & Token Cost Calculator.
+This app should help developers estimate the cost of API calls and token usage for any web application—whether it is still being built or already exists.
+🎯 Core Requirements
+
+
+Two user modes:
+
+
+Mode 1: For new web apps being built
+
+
+Allow users to manually input:
+
+
+Estimated number of API calls
+
+
+Expected payload size (tokens or bytes)
+
+
+API provider & model (OpenAI, Anthropic, Google, AWS, etc.)
+
+
+Other relevant parameters
+
+
+
+
+
+
+Mode 2: For existing web apps
+
+
+Provide a text field where users can paste the URL of their web app.
+
+
+Include a “Start Calculation” button that:
+
+
+Scans the domain (ONLY publicly visible info—no sensitive data)
+
+
+Attempts to detect:
+
+
+API provider(s) used
+
+
+Token usage patterns
+
+
+Potential pricing based on official provider pricing pages
+
+
+
+
+
+
+If detection isn’t possible, fall back to structured questions.
+
+
+
+
+
+
+💰 Smart Cost Detection
+The cost calculator must have:
+
+
+Ability to detect API/token provider (e.g., OpenAI GPT, Claude, Gemini, Azure OpenAI, AWS Bedrock, etc.).
+
+
+Map detected providers to their correct latest pricing tables.
+
+
+Display:
+
+
+Cost per 1,000 tokens or per API call
+
+
+Estimated monthly and annual cost
+
+
+Tiered pricing (if applicable)
+
+
+
+
+Provide comparative alternatives:
+
+
+Cheaper models
+
+
+Faster providers
+
+
+Cost-saving configurations
+
+
+“Optimization tips” (batching, caching, compression, etc.)
+
+
+
+
+🔐 Security Requirements
+The app must:
+
+
+Respect and protect users’ API keys
+
+
+Never store keys or personal information
+
+
+Clearly inform users that:
+
+
+No data is saved
+
+
+No sensitive content leaves the browser unless required
+
+
+
+
+Use secure UI components for key entry (masked inputs)
+
+
+🖥️ User-Friendly UI
+Build a beautiful, modern UI/UX. Include:
+
+
+Clean onboarding
+
+
+Step-by-step workflow
+
+
+Light & dark mode
+
+
+Responsive layout for mobile / desktop
+
+
+High-quality icons
+
+
+A smooth interactive dashboard with:
+
+
+Cost breakdown charts
+
+
+Provider comparison table
+
+
+Token usage visualizations
+
+
+Monthly/annual cost trends
+
+
+Savings insights
+
+
+
+
+Interactive components:
+
+
+Sliders
+
+
+Drop-downs
+
+
+Tooltips
+
+
+Real-time calculations
+
+
+Hover effects
+
+
+
+
+Use:
+
+
+React + TailwindCSS
+
+
+Or Next.js + TailwindCSS
+
+
+Any modern chart library (Recharts, Chart.js, etc.)
+
+
+📈 Dashboard Features
+Include a professional dashboard with:
+
+
+Cost breakdown bar chart
+
+
+Token usage donut chart
+
+
+Provider comparison table
+
+
+"Cost optimization suggestions"
+
+
+"Projected savings" view
+
+
+Support for exporting PDF/CSV reports
+
+
+🌍 Affiliate Integration
+Add a section for:
+
+
+Affiliate links to cloud/API providers
+
+
+AI tools
+
+
+Hosting providers
+Make it unobtrusive but available (sidebar or footer).
+
+
+🧠 Advanced Features
+
+
+Allow importing log files (JSON, CSV) for real usage analysis
+
+
+Allow switching between multiple pricing regions (US/EU/Asia)
+
+
+Optional browser-side anonymized analytics
+
+
+Optional cost alerts (email or browser push)
+
+
+📦 Deliverables
+Provide:
+
+
+Full source code (preferably React or Next.js)
+
+
+Step-by-step setup instructions
+
+
+All UI components
+
+
+Backend logic (if needed)
+
+
+Automated cost calculation engine
+
+
+Sample pricing database
+
+
+Examples and test data
+
+
+Responsive design implementation
+
+
+Make everything clean, modular, well-commented, and production-ready.
+PROMPT END
